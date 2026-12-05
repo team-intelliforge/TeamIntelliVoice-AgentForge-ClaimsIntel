@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Sample workflow package (simplified)",
+  "type": "object",
+  "required": ["name", "version", "steps"],
+  "properties": {
+    "name": {"type": "string"},
+    "version": {"type": "string"},
+    "steps": {"type": "array", "items": {"type": "object", "required": ["id", "description"]}},
+    "rules": {"type": "array", "items": {"type": "object", "required": ["field", "op", "value", "outcome"]}}
+  }
+}

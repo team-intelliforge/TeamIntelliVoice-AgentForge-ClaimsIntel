@@ -1,0 +1,210 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 3144 >>
+stream
+BT /F1 9 Tf 72 765 Td (Acme Health Insurance - Claims Genuineness Process Manual \(synthetic\)) Tj ET
+BT /F1 9 Tf 72 30 Td (Confidential - for staff use only - Page 1 of 3) Tj ET
+BT /F2 18 Tf 72 700.0 Td (Health Insurance Claim Handling - Process Manual) Tj ET
+BT /F1 11 Tf 72 666.0 Td (Document ID: ACME-CLM-PM-002 | Version 2 | Owner: Claims Operations | Synthetic demo content) Tj ET
+BT /F2 14 Tf 72 642.0 Td (1. Purpose) Tj ET
+BT /F1 11 Tf 72 618.0 Td (This manual describes how Acme Health Insurance verifies, routes and approves cashless and) Tj ET
+BT /F1 11 Tf 72 600.0 Td (reimbursement claims. It follows the approved blueprint, Claims v2, step by step \(S1 to S6\).) Tj ET
+BT /F2 14 Tf 72 576.0 Td (2. Scope) Tj ET
+BT /F1 11 Tf 72 552.0 Td (It applies to every claim filed at a network or out-of-network hospital under a plan.) Tj ET
+BT /F1 11 Tf 72 534.0 Td (Pre-authorisation and hospital empanelment are covered by their own manuals.) Tj ET
+BT /F2 14 Tf 72 510.0 Td (3. Roles) Tj ET
+BT /F1 11 Tf 72 486.0 Td (Coordinator: files claims and starts verification.) Tj ET
+BT /F1 11 Tf 72 468.0 Td (Investigator: reviews every claim that is flagged.) Tj ET
+BT /F1 11 Tf 72 450.0 Td (Claims Manager: approves large claims and decides suspected fraud and rejections.) Tj ET
+BT /F1 11 Tf 72 432.0 Td (Admin: manages users and activates the signed workflow package.) Tj ET
+BT /F2 14 Tf 72 408.0 Td (4. Workflow at a glance) Tj ET
+BT /F1 11 Tf 72 384.0 Td (Capture claim > S1 Covered? > S2 Amount above limit? > S3 Distance? >) Tj ET
+BT /F1 11 Tf 72 366.0 Td (S4/S5 Patterns and duplicates > S6 Human decision. Every claim passes through all steps.) Tj ET
+BT /F2 14 Tf 72 342.0 Td (5. Thresholds) Tj ET
+72 318.0 m 522 318.0 l S
+72 296.0 m 522 296.0 l S
+72 274.0 m 522 274.0 l S
+72 252.0 m 522 252.0 l S
+72 230.0 m 522 230.0 l S
+72 318.0 m 72 230.0 l S
+182 318.0 m 182 230.0 l S
+347 318.0 m 347 230.0 l S
+522 318.0 m 522 230.0 l S
+BT /F2 10.5 Tf 78 303.0 Td (Ref) Tj ET
+BT /F2 10.5 Tf 188 303.0 Td (Threshold) Tj ET
+BT /F2 10.5 Tf 353 303.0 Td (Value) Tj ET
+BT /F1 10.5 Tf 78 281.0 Td (T1) Tj ET
+BT /F1 10.5 Tf 188 281.0 Td (Claims Manager approval) Tj ET
+BT /F1 10.5 Tf 353 281.0 Td (INR 700,000) Tj ET
+BT /F1 10.5 Tf 78 259.0 Td (T2) Tj ET
+BT /F1 10.5 Tf 188 259.0 Td (Distance flag) Tj ET
+BT /F1 10.5 Tf 353 259.0 Td (50 km) Tj ET
+BT /F1 10.5 Tf 78 237.0 Td (T3) Tj ET
+BT /F1 10.5 Tf 188 237.0 Td (Repeat claims) Tj ET
+BT /F1 10.5 Tf 353 237.0 Td (3 or more in 30 days) Tj ET
+BT /F2 14 Tf 72 200.0 Td (6. Procedure) Tj ET
+BT /F1 11 Tf 72 176.0 Td (Capture. Record claimant, plan, procedure, amount, hospital, doctor and date of treatment.) Tj ET
+BT /F1 11 Tf 72 158.0 Td (S1. Check whether the procedure code is covered by the plan. If it is not covered, route) Tj ET
+BT /F1 11 Tf 72 140.0 Td (    the claim to a senior reviewer. Do not reject it.) Tj ET
+BT /F1 11 Tf 72 122.0 Td (S2. If the amount is above INR 700,000 \(T1\), the Claims Manager must approve it.) Tj ET
+BT /F1 11 Tf 72 104.0 Td (S3. If the hospital is more than 50 km \(T2\) from the claimant's home, send it for) Tj ET
+BT /F1 11 Tf 72 86.0 Td (    location review.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 3931 >>
+stream
+BT /F1 9 Tf 72 765 Td (Acme Health Insurance - Claims Genuineness Process Manual \(synthetic\)) Tj ET
+BT /F1 9 Tf 72 30 Td (Confidential - for staff use only - Page 2 of 3) Tj ET
+BT /F1 11 Tf 72 700.0 Td (S4. If the same hospital or doctor has 3 or more claims in 30 days \(T3\), raise the score.) Tj ET
+BT /F1 11 Tf 72 682.0 Td (S5. If the claim matches an earlier claim, send it to review with the matched claim ID.) Tj ET
+BT /F1 11 Tf 72 664.0 Td (S6. A low confidence result, a rejection or a suspected fraud finding always needs a) Tj ET
+BT /F1 11 Tf 72 646.0 Td (    human decision. The system recommends only. It never rejects or pays on its own.) Tj ET
+BT /F2 14 Tf 72 622.0 Td (7. Exceptions) Tj ET
+BT /F1 11 Tf 72 598.0 Td (E1. Expired plan: hold the claim and notify the claimant.) Tj ET
+BT /F1 11 Tf 72 580.0 Td (E2. Missing doctor name: ask once, then route the claim to a human.) Tj ET
+BT /F2 14 Tf 72 556.0 Td (8. Outcomes) Tj ET
+72 532.0 m 522 532.0 l S
+72 510.0 m 522 510.0 l S
+72 488.0 m 522 488.0 l S
+72 466.0 m 522 466.0 l S
+72 444.0 m 522 444.0 l S
+72 422.0 m 522 422.0 l S
+72 400.0 m 522 400.0 l S
+72 378.0 m 522 378.0 l S
+72 532.0 m 72 378.0 l S
+182 532.0 m 182 378.0 l S
+347 532.0 m 347 378.0 l S
+522 532.0 m 522 378.0 l S
+BT /F2 10.5 Tf 78 517.0 Td (Outcome) Tj ET
+BT /F2 10.5 Tf 188 517.0 Td (Cause) Tj ET
+BT /F2 10.5 Tf 353 517.0 Td (Next owner) Tj ET
+BT /F1 10.5 Tf 78 495.0 Td (Clean) Tj ET
+BT /F1 10.5 Tf 188 495.0 Td (No flags raised) Tj ET
+BT /F1 10.5 Tf 353 495.0 Td (Human review, then pay) Tj ET
+BT /F1 10.5 Tf 78 473.0 Td (Not covered) Tj ET
+BT /F1 10.5 Tf 188 473.0 Td (S1) Tj ET
+BT /F1 10.5 Tf 353 473.0 Td (Senior reviewer) Tj ET
+BT /F1 10.5 Tf 78 451.0 Td (Manager approval) Tj ET
+BT /F1 10.5 Tf 188 451.0 Td (S2) Tj ET
+BT /F1 10.5 Tf 353 451.0 Td (Claims Manager) Tj ET
+BT /F1 10.5 Tf 78 429.0 Td (Location review) Tj ET
+BT /F1 10.5 Tf 188 429.0 Td (S3) Tj ET
+BT /F1 10.5 Tf 353 429.0 Td (Investigator) Tj ET
+BT /F1 10.5 Tf 78 407.0 Td (Possible duplicate) Tj ET
+BT /F1 10.5 Tf 188 407.0 Td (S5) Tj ET
+BT /F1 10.5 Tf 353 407.0 Td (Investigator) Tj ET
+BT /F1 10.5 Tf 78 385.0 Td (Suspected fraud) Tj ET
+BT /F1 10.5 Tf 188 385.0 Td (S3 and S4) Tj ET
+BT /F1 10.5 Tf 353 385.0 Td (Claims Manager) Tj ET
+BT /F2 14 Tf 72 348.0 Td (9. Agent roster and tools) Tj ET
+BT /F1 11 Tf 72 324.0 Td (Each step is run by one agent. Agents use only the tools listed for them.) Tj ET
+72 306.0 m 522 306.0 l S
+72 284.0 m 522 284.0 l S
+72 262.0 m 522 262.0 l S
+72 240.0 m 522 240.0 l S
+72 218.0 m 522 218.0 l S
+72 196.0 m 522 196.0 l S
+72 174.0 m 522 174.0 l S
+72 152.0 m 522 152.0 l S
+72 306.0 m 72 152.0 l S
+182 306.0 m 182 152.0 l S
+347 306.0 m 347 152.0 l S
+522 306.0 m 522 152.0 l S
+BT /F2 10.5 Tf 78 291.0 Td (Agent) Tj ET
+BT /F2 10.5 Tf 188 291.0 Td (Tools) Tj ET
+BT /F2 10.5 Tf 353 291.0 Td (Steps) Tj ET
+BT /F1 10.5 Tf 78 269.0 Td (Guardrail) Tj ET
+BT /F1 10.5 Tf 188 269.0 Td (scope, injection, role checks) Tj ET
+BT /F1 10.5 Tf 353 269.0 Td (System) Tj ET
+BT /F1 10.5 Tf 78 247.0 Td (Orchestrator) Tj ET
+BT /F1 10.5 Tf 188 247.0 Td (intent router, tool planner) Tj ET
+BT /F1 10.5 Tf 353 247.0 Td (-) Tj ET
+BT /F1 10.5 Tf 78 225.0 Td (Intake) Tj ET
+BT /F1 10.5 Tf 188 225.0 Td (code_lookup, policy_lookup) Tj ET
+BT /F1 10.5 Tf 353 225.0 Td (S1) Tj ET
+BT /F1 10.5 Tf 78 203.0 Td (Verification) Tj ET
+BT /F1 10.5 Tf 188 203.0 Td (check_duplicate, geo_distance) Tj ET
+BT /F1 10.5 Tf 353 203.0 Td (S3, S4, S5) Tj ET
+BT /F1 10.5 Tf 78 181.0 Td (Scoring) Tj ET
+BT /F1 10.5 Tf 188 181.0 Td (score_claim) Tj ET
+BT /F1 10.5 Tf 353 181.0 Td (S6) Tj ET
+BT /F1 10.5 Tf 78 159.0 Td (Decision) Tj ET
+BT /F1 10.5 Tf 188 159.0 Td (request_human_approval) Tj ET
+BT /F1 10.5 Tf 353 159.0 Td (S2) Tj ET
+BT /F2 14 Tf 72 122.0 Td (10. Tools) Tj ET
+BT /F1 11 Tf 72 98.0 Td (K1 policy_lookup: API, GET /policy/{id}, read only.) Tj ET
+BT /F1 11 Tf 72 80.0 Td (K2 code_lookup: database table procedure_codes, read only.) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+9 0 obj
+<< /Length 1493 >>
+stream
+BT /F1 9 Tf 72 765 Td (Acme Health Insurance - Claims Genuineness Process Manual \(synthetic\)) Tj ET
+BT /F1 9 Tf 72 30 Td (Confidential - for staff use only - Page 3 of 3) Tj ET
+BT /F1 11 Tf 72 700.0 Td (K3 notify_claimant: API, POST /notify, writes data.) Tj ET
+BT /F2 14 Tf 72 676.0 Td (11. Human approval gate) Tj ET
+BT /F1 11 Tf 72 652.0 Td (These always stop for a person: reject, payout, suspected fraud, over-limit amount and) Tj ET
+BT /F1 11 Tf 72 634.0 Td (low confidence. Only a human can approve them.) Tj ET
+BT /F2 14 Tf 72 610.0 Td (12. Records) Tj ET
+BT /F1 11 Tf 72 586.0 Td (Every action is kept in the audit trail: who, which tool, which blueprint version and) Tj ET
+BT /F1 11 Tf 72 568.0 Td (step, and the result. Never use age, gender, religion, caste or disability in a decision.) Tj ET
+BT /F2 14 Tf 72 544.0 Td (13. Revision history) Tj ET
+72 520.0 m 522 520.0 l S
+72 498.0 m 522 498.0 l S
+72 476.0 m 522 476.0 l S
+72 454.0 m 522 454.0 l S
+72 520.0 m 72 454.0 l S
+182 520.0 m 182 454.0 l S
+347 520.0 m 347 454.0 l S
+522 520.0 m 522 454.0 l S
+BT /F2 10.5 Tf 78 505.0 Td (Version) Tj ET
+BT /F2 10.5 Tf 188 505.0 Td (Date) Tj ET
+BT /F2 10.5 Tf 353 505.0 Td (Change) Tj ET
+BT /F1 10.5 Tf 78 483.0 Td (v1) Tj ET
+BT /F1 10.5 Tf 188 483.0 Td (12 Oct 2026) Tj ET
+BT /F1 10.5 Tf 353 483.0 Td (Initial; limit INR 500,000) Tj ET
+BT /F1 10.5 Tf 78 461.0 Td (v2) Tj ET
+BT /F1 10.5 Tf 188 461.0 Td (30 Nov 2026) Tj ET
+BT /F1 10.5 Tf 353 461.0 Td (Limit INR 700,000; E2, S6 added) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 9 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000128 00000 n 
+0000000225 00000 n 
+0000000327 00000 n 
+0000003523 00000 n 
+0000003659 00000 n 
+0000007642 00000 n 
+0000007778 00000 n 
+0000009323 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+9460
+%%EOF

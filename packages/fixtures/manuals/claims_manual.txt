@@ -1,0 +1,4 @@
+Receive the claim form
+Verify the policy is active
+Check the amount against the limit
+Approve or flag the claim
